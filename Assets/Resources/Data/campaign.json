@@ -1,0 +1,402 @@
+{
+  "chapters": [
+    {
+      "title": "A Door Opens",
+      "deliveries": 7,
+      "personal": 3,
+      "beats": [
+        {
+          "npc": 0,
+          "after": 0,
+          "title": "The first promise",
+          "dialogue": "Maya runs a small floral studio from her townhouse. Her previous supplier kept missing appointments. She takes a chance on your fledgling business.",
+          "question": "Maya asks if you can guarantee a reliable delivery.",
+          "choices": [
+            "I'll earn that trust, one delivery at a time.",
+            "I can offer an affordable trial shipment."
+          ],
+          "response": [
+            "Maya smiles. Reliability matters more than promises.",
+            "Maya accepts the trial and offers to recommend you."
+          ],
+          "reward": 5
+        },
+        {
+          "npc": 1,
+          "after": 3,
+          "title": "A second chance",
+          "dialogue": "Sofia, an independent designer, needs stock before her launch. One wrong delivery could cost her a client.",
+          "question": "How will you handle her urgent request?",
+          "choices": [
+            "I will double-check the packing and hand it over myself.",
+            "I'll build a repeatable process so nothing gets lost."
+          ],
+          "response": [
+            "She appreciates the personal attention.",
+            "She respects your practical approach."
+          ],
+          "reward": 7
+        },
+        {
+          "npc": 0,
+          "after": 7,
+          "title": "Beyond the workshop",
+          "dialogue": "Maya has been telling her neighbors about your shop. Demand is growing. She introduces you to a dispatch strategist who can help you move up.",
+          "question": "What is your next move?",
+          "choices": [
+            "Expand carefully and keep our service personal.",
+            "Build a team before taking on larger contracts."
+          ],
+          "response": [
+            "Maya wishes you luck with the expansion.",
+            "Maya offers to introduce you to local businesses."
+          ],
+          "reward": 10
+        }
+      ]
+    },
+    {
+      "title": "The Neighborhood Network",
+      "deliveries": 10,
+      "personal": 3,
+      "beats": [
+        {
+          "npc": 2,
+          "after": 0,
+          "title": "The new warehouse",
+          "dialogue": "Jasmine manages a boutique gym and needs regular shipments. She wants transparent prices and fewer missed deliveries.",
+          "question": "What can you offer?",
+          "choices": [
+            "Clear invoices and a dependable delivery schedule.",
+            "A standing order with an agreed service window."
+          ],
+          "response": [
+            "Jasmine agrees to test your service.",
+            "Jasmine values the straightforward deal."
+          ],
+          "reward": 7
+        },
+        {
+          "npc": 3,
+          "after": 5,
+          "title": "A rival appears",
+          "dialogue": "Elena's company is winning contracts by promising impossible prices. Nora, a local entrepreneur, warns you against chasing every deal.",
+          "question": "How will you compete?",
+          "choices": [
+            "Protect quality and compete on dependable delivery.",
+            "Find savings through smarter purchasing."
+          ],
+          "response": [
+            "Nora recommends you to her network.",
+            "Nora agrees that sustainable margins matter."
+          ],
+          "reward": 10
+        },
+        {
+          "npc": 1,
+          "after": 10,
+          "title": "A partner's recommendation",
+          "dialogue": "Sofia's business is thriving. She believes your next step is to control production instead of depending entirely on wholesalers.",
+          "question": "What is your plan?",
+          "choices": [
+            "Invest in small-scale production.",
+            "Build the team first, then start manufacturing."
+          ],
+          "response": [
+            "Sofia is excited to see what you build.",
+            "Sofia introduces you to a quality specialist."
+          ],
+          "reward": 15
+        }
+      ]
+    },
+    {
+      "title": "Made in the City",
+      "deliveries": 12,
+      "personal": 4,
+      "beats": [
+        {
+          "npc": 4,
+          "after": 0,
+          "title": "The first production run",
+          "dialogue": "Elise needs reliable household products for her shop. She invites you to demonstrate that a local manufacturer can compete.",
+          "question": "What is your first priority?",
+          "choices": [
+            "Quality checks and safe packaging.",
+            "Consistent costs and dependable supply."
+          ],
+          "response": [
+            "Elise agrees to stock your products.",
+            "Elise offers a trial wholesale order."
+          ],
+          "reward": 10
+        },
+        {
+          "npc": 2,
+          "after": 6,
+          "title": "An unexpected setback",
+          "dialogue": "A supplier's shipment is late and Jasmine's stock is low. She asks whether you can manufacture replacements to avoid another delay.",
+          "question": "How will you handle it?",
+          "choices": [
+            "Build reserve stock and check every batch.",
+            "Use production scheduling to prevent shortages."
+          ],
+          "response": [
+            "Jasmine values the honest update.",
+            "Jasmine is impressed by the improved process."
+          ],
+          "reward": 13
+        },
+        {
+          "npc": 4,
+          "after": 12,
+          "title": "Factory contracts",
+          "dialogue": "Elise shows you a letter from a regional distributor. It could be your biggest contract yet, but only if you can prove dependable fulfillment.",
+          "question": "What will you tell her?",
+          "choices": [
+            "We will scale without sacrificing quality.",
+            "We'll train experienced managers and plan carefully."
+          ],
+          "response": [
+            "Elise endorses your proposal.",
+            "Elise agrees to recommend your factory."
+          ],
+          "reward": 18
+        }
+      ]
+    },
+    {
+      "title": "The Rival's Offer",
+      "deliveries": 13,
+      "personal": 4,
+      "beats": [
+        {
+          "npc": 3,
+          "after": 0,
+          "title": "The industrial district",
+          "dialogue": "Nora has heard about your factory. A competing firm wants to buy you out, but your staff are excited about independence.",
+          "question": "What will you do?",
+          "choices": [
+            "Keep building our own company.",
+            "Negotiate partnerships without losing control."
+          ],
+          "response": [
+            "Nora backs your independence.",
+            "Nora admires your negotiation skills."
+          ],
+          "reward": 13
+        },
+        {
+          "npc": 5,
+          "after": 6,
+          "title": "Pressure from the market",
+          "dialogue": "Serena, a consultant, explains that a competitor is trying to undercut your national contract. Your reputation is your advantage.",
+          "question": "How do you respond?",
+          "choices": [
+            "Demonstrate reliable service with personal deliveries.",
+            "Invest in efficiency and let the results speak."
+          ],
+          "response": [
+            "Serena agrees to help connect you with clients.",
+            "Serena congratulates you on the long-term thinking."
+          ],
+          "reward": 16
+        },
+        {
+          "npc": 3,
+          "after": 13,
+          "title": "The alliance",
+          "dialogue": "Your rival can no longer ignore your progress. Nora offers to arrange a meeting and encourages you to treat the negotiation as a partnership.",
+          "question": "What matters most to you?",
+          "choices": [
+            "A fair alliance where both sides benefit.",
+            "A stronger network and better jobs for our team."
+          ],
+          "response": [
+            "Nora supports your approach.",
+            "Nora agrees to arrange the introduction."
+          ],
+          "reward": 20
+        }
+      ]
+    },
+    {
+      "title": "Across the Nation",
+      "deliveries": 14,
+      "personal": 5,
+      "beats": [
+        {
+          "npc": 5,
+          "after": 0,
+          "title": "The national contract",
+          "dialogue": "Serena brings the opportunity you have been waiting for: national distribution. She asks how you will manage the scale.",
+          "question": "What is your strategy?",
+          "choices": [
+            "Automate routine work and stay close to customers.",
+            "Hire specialists and audit the important decisions."
+          ],
+          "response": [
+            "Serena sees leadership potential.",
+            "Serena introduces you to her distribution contacts."
+          ],
+          "reward": 15
+        },
+        {
+          "npc": 0,
+          "after": 7,
+          "title": "Remember your roots",
+          "dialogue": "Maya remembers your tiny workshop. She asks whether you will keep delivering to smaller customers even after national expansion.",
+          "question": "What do you promise?",
+          "choices": [
+            "Every customer still deserves care.",
+            "We will keep a dedicated local delivery service."
+          ],
+          "response": [
+            "Maya is delighted you remember the neighborhood.",
+            "Maya encourages you to keep local roots."
+          ],
+          "reward": 20
+        },
+        {
+          "npc": 5,
+          "after": 14,
+          "title": "The international invitation",
+          "dialogue": "Serena has secured an invitation to an international trade event. Your advisors believe you can build a genuine empire.",
+          "question": "What should the company become?",
+          "choices": [
+            "A trusted international logistics brand.",
+            "A company where good teams can thrive."
+          ],
+          "response": [
+            "Serena forwards your proposal.",
+            "Serena welcomes your ambition."
+          ],
+          "reward": 25
+        }
+      ]
+    },
+    {
+      "title": "Legacy of an Empire",
+      "deliveries": 16,
+      "personal": 5,
+      "beats": [
+        {
+          "npc": 1,
+          "after": 0,
+          "title": "The city remembers",
+          "dialogue": "Sofia's showroom now features products delivered by your company. She reflects on how far both businesses have come.",
+          "question": "What does success mean to you?",
+          "choices": [
+            "The freedom to choose meaningful work.",
+            "Helping the people who supported me grow."
+          ],
+          "response": [
+            "Sofia smiles at the shared memories.",
+            "Sofia raises a toast to your progress."
+          ],
+          "reward": 20
+        },
+        {
+          "npc": 4,
+          "after": 8,
+          "title": "The final challenge",
+          "dialogue": "Elise warns that rapid expansion can make leaders forget the everyday details. She asks you to complete a few deliveries personally before the final announcement.",
+          "question": "Will you return to the streets?",
+          "choices": [
+            "Absolutely. I still enjoy the work.",
+            "Yes. It helps me understand what my team needs."
+          ],
+          "response": [
+            "Elise is pleased to hear it.",
+            "Elise gives you a warm send-off."
+          ],
+          "reward": 25
+        },
+        {
+          "npc": 5,
+          "after": 16,
+          "title": "Your own future",
+          "dialogue": "Your advisors and customers gather to celebrate the empire you built. Serena offers one final piece of advice: enjoy the city you helped connect.",
+          "question": "What will you do now?",
+          "choices": [
+            "Explore the city and enjoy the relationships I've built.",
+            "Keep growing the company at my own pace."
+          ],
+          "response": [
+            "The city is yours to explore. Your story continues.",
+            "Your team cheers. The future is open."
+          ],
+          "reward": 35
+        }
+      ]
+    }
+  ],
+  "residents": [
+    {
+      "name": "Maya Chen",
+      "age": 28,
+      "role": "Florist",
+      "address": "14 Willow Lane",
+      "color": "#a64370",
+      "hair": "#35282b",
+      "skin": "#dfb29c",
+      "likes": "flowers and quiet cafes",
+      "greeting": "Welcome back! Your deliveries are always a bright spot in my day."
+    },
+    {
+      "name": "Sofia Rivera",
+      "age": 27,
+      "role": "Designer",
+      "address": "22 Juniper Road",
+      "color": "#427d9e",
+      "hair": "#3e241e",
+      "skin": "#cb9874",
+      "likes": "design and art",
+      "greeting": "Hey! I was just working on my new collection."
+    },
+    {
+      "name": "Jasmine Brooks",
+      "age": 30,
+      "role": "Fitness studio owner",
+      "address": "36 Cedar Avenue",
+      "color": "#8055a5",
+      "hair": "#211d24",
+      "skin": "#98684f",
+      "likes": "fitness and city parks",
+      "greeting": "Good to see you. How is the business going?"
+    },
+    {
+      "name": "Nora Blake",
+      "age": 29,
+      "role": "Entrepreneur",
+      "address": "48 Maple Street",
+      "color": "#b78649",
+      "hair": "#734123",
+      "skin": "#e7b99b",
+      "likes": "business and coffee",
+      "greeting": "I have been following your company's progress."
+    },
+    {
+      "name": "Elise Martin",
+      "age": 31,
+      "role": "Retailer",
+      "address": "52 Oak Court",
+      "color": "#488f81",
+      "hair": "#a57139",
+      "skin": "#edc5ac",
+      "likes": "books and travel",
+      "greeting": "It's nice to see you out in the neighborhood."
+    },
+    {
+      "name": "Serena Vale",
+      "age": 32,
+      "role": "Consultant",
+      "address": "68 Pine Boulevard",
+      "color": "#985461",
+      "hair": "#372b30",
+      "skin": "#c9977b",
+      "likes": "architecture and music",
+      "greeting": "I always have time for a good conversation."
+    }
+  ]
+}

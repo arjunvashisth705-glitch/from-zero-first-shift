@@ -1,0 +1,24 @@
+PASS cardboard_box_01.glb 1 meshes 0 clips
+PASS classic_laptop.glb 3 meshes 0 clips
+PASS desk_lamp_arm_01.glb 1 meshes 0 clips
+PASS founder-rider.glb 1 meshes 3 clips
+PASS hanging_industrial_lamp.glb 1 meshes 0 clips
+PASS industrial_storage_cart.glb 1 meshes 0 clips
+PASS metal_office_desk.glb 9 meshes 0 clips
+PASS metal_toolbox.glb 6 meshes 0 clips
+PASS metal_trash_can.glb 8 meshes 0 clips
+PASS painted_wooden_bench.glb 1 meshes 0 clips
+PASS plastic_crate_01.glb 1 meshes 0 clips
+PASS potted_plant_01.glb 4 meshes 0 clips
+PASS resident-1.glb 1 meshes 3 clips
+PASS resident-2.glb 1 meshes 3 clips
+PASS resident-3.glb 1 meshes 3 clips
+PASS resident-4.glb 1 meshes 3 clips
+PASS resident-5.glb 1 meshes 3 clips
+PASS resident-6.glb 1 meshes 3 clips
+PASS rollershutter_door.glb 2 meshes 0 clips
+PASS street_lamp_01.glb 1 meshes 0 clips
+PASS tree_small_02.glb 1 meshes 0 clips
+PASS warehouse-worker.glb 1 meshes 3 clips
+PASS worn_metal_rack.glb 1 meshes 0 clips
+PASS all images, 23 GLBs, external textures and resident rigs

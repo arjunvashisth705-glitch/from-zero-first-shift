@@ -1,0 +1,96 @@
+PASS accept
+PASS out-of-order actions rejected
+PASS purchase
+PASS duplicate purchase rejected
+PASS receive
+PASS stock unit 0
+PASS stock unit 1
+PASS stock duplication rejected
+PASS pick unit 0
+PASS can't pick while carrying
+PASS can't pack while carrying
+PASS place unit 0
+PASS pick unit 1
+PASS can't pick while carrying
+PASS can't pack while carrying
+PASS place unit 1
+PASS pack
+PASS duplicate carton rejected
+PASS bill
+PASS cent exact purchase, carton and invoice
+PASS load van
+PASS can't deliver loaded van
+PASS unload
+PASS delivery settlement
+PASS correct cash/profit/trust
+PASS duplicate delivery rejected
+PASS save validity
+PASS accept
+PASS out-of-order actions rejected
+PASS purchase
+PASS duplicate purchase rejected
+PASS receive
+PASS stock unit 0
+PASS stock unit 1
+PASS stock duplication rejected
+PASS pick unit 0
+PASS can't pick while carrying
+PASS can't pack while carrying
+PASS place unit 0
+PASS pick unit 1
+PASS can't pick while carrying
+PASS can't pack while carrying
+PASS place unit 1
+PASS pack
+PASS duplicate carton rejected
+PASS bill
+PASS priority load
+PASS late no bonus, no financial penalty
+PASS accept
+PASS out-of-order actions rejected
+PASS purchase
+PASS duplicate purchase rejected
+PASS receive
+PASS stock unit 0
+PASS stock unit 1
+PASS stock duplication rejected
+PASS pick unit 0
+PASS can't pick while carrying
+PASS can't pack while carrying
+PASS place unit 0
+PASS pick unit 1
+PASS can't pick while carrying
+PASS can't pack while carrying
+PASS place unit 1
+PASS pack
+PASS duplicate carton rejected
+PASS bill
+PASS courier dispatched
+PASS no courier double delivery
+PASS tracked transit delay
+PASS courier fee and timely bonus accounted
+PASS accept
+PASS out-of-order actions rejected
+PASS purchase
+PASS duplicate purchase rejected
+PASS receive
+PASS stock unit 0
+PASS stock unit 1
+PASS stock duplication rejected
+PASS pick unit 0
+PASS can't pick while carrying
+PASS can't pack while carrying
+PASS place unit 0
+PASS pick unit 1
+PASS can't pick while carrying
+PASS can't pack while carrying
+PASS place unit 1
+PASS pack
+PASS duplicate carton rejected
+PASS bill
+PASS resume van
+PASS save roundtrip and parcel ownership
+PASS working capital check
+PASS existing stock bypasses supplier
+PASS negative inventory invalid
+Passed 95 ledger assertions.

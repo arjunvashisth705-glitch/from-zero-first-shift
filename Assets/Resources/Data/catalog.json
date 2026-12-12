@@ -1,0 +1,487 @@
+{
+  "products": [
+    {
+      "id": "shampoo",
+      "name": "Daily Care Shampoo",
+      "category": "care",
+      "sku": "PC-101",
+      "price": 12.45,
+      "cost": 7.1,
+      "gst": 8,
+      "weight": 0.42,
+      "volume": 550,
+      "color": "#7ea6bb",
+      "shape": "bottle"
+    },
+    {
+      "id": "toothpaste",
+      "name": "Mint Toothpaste",
+      "category": "care",
+      "sku": "PC-102",
+      "price": 5.45,
+      "cost": 3.1,
+      "gst": 8,
+      "weight": 0.15,
+      "volume": 230,
+      "color": "#a5c8a4",
+      "shape": "carton"
+    },
+    {
+      "id": "soap",
+      "name": "Bath Soap (3 pack)",
+      "category": "care",
+      "sku": "PC-103",
+      "price": 8.95,
+      "cost": 5.15,
+      "gst": 8,
+      "weight": 0.32,
+      "volume": 460,
+      "color": "#dba68e",
+      "shape": "carton"
+    },
+    {
+      "id": "tea",
+      "name": "Premium Tea 250 g",
+      "category": "grocery",
+      "sku": "GR-201",
+      "price": 9.95,
+      "cost": 5.75,
+      "gst": 8,
+      "weight": 0.27,
+      "volume": 380,
+      "color": "#5b7762",
+      "shape": "carton"
+    },
+    {
+      "id": "coffee",
+      "name": "Ground Coffee 200 g",
+      "category": "grocery",
+      "sku": "GR-202",
+      "price": 17.45,
+      "cost": 10.35,
+      "gst": 8,
+      "weight": 0.23,
+      "volume": 470,
+      "color": "#926d51",
+      "shape": "bag"
+    },
+    {
+      "id": "biscuits",
+      "name": "Butter Biscuits 300 g",
+      "category": "grocery",
+      "sku": "GR-203",
+      "price": 7.95,
+      "cost": 4.45,
+      "gst": 8,
+      "weight": 0.32,
+      "volume": 530,
+      "color": "#c49e53",
+      "shape": "carton"
+    },
+    {
+      "id": "detergent",
+      "name": "Laundry Detergent 1 kg",
+      "category": "home",
+      "sku": "HG-301",
+      "price": 14.45,
+      "cost": 8.35,
+      "gst": 8,
+      "weight": 1.05,
+      "volume": 1500,
+      "color": "#7798bc",
+      "shape": "bag"
+    },
+    {
+      "id": "cleaner",
+      "name": "Surface Cleaner 500 ml",
+      "category": "home",
+      "sku": "HG-302",
+      "price": 9.95,
+      "cost": 5.55,
+      "gst": 8,
+      "weight": 0.55,
+      "volume": 700,
+      "color": "#d6b65f",
+      "shape": "bottle"
+    },
+    {
+      "id": "towels",
+      "name": "Cotton Hand Towel Set",
+      "category": "home",
+      "sku": "HG-303",
+      "price": 19.95,
+      "cost": 11.3,
+      "gst": 8,
+      "weight": 0.42,
+      "volume": 1900,
+      "color": "#b78588",
+      "shape": "fabric"
+    }
+  ],
+  "stages": [
+    {
+      "name": "Online storefront",
+      "place": "Rented mall backroom",
+      "rank": "Founder",
+      "target": 7,
+      "investment": 0,
+      "width": 10,
+      "depth": 13,
+      "staff": 0,
+      "items": 2,
+      "mult": 1,
+      "story": "Arjun has $250, a rented backroom and one online customer. Every dollar matters. Build your reputation by fulfilling orders yourself."
+    },
+    {
+      "name": "Retail warehouse",
+      "place": "Dedicated distribution store",
+      "rank": "Owner",
+      "target": 10,
+      "investment": 32.5,
+      "width": 14,
+      "depth": 15,
+      "staff": 2,
+      "items": 3,
+      "mult": 1,
+      "story": "Orders are arriving faster than one person can handle. Expand inventory space and recruit your first team."
+    },
+    {
+      "name": "Manufacturing workshop",
+      "place": "Small production facility",
+      "rank": "Manufacturer",
+      "target": 12,
+      "investment": 55,
+      "width": 17,
+      "depth": 18,
+      "staff": 4,
+      "items": 3,
+      "mult": 1,
+      "story": "Buying everything from suppliers slows growth. Begin producing selected goods in-house and build a more reliable supply chain."
+    },
+    {
+      "name": "Industrial factory",
+      "place": "Large-scale production plant",
+      "rank": "Industrialist",
+      "target": 13,
+      "investment": 80,
+      "width": 21,
+      "depth": 20,
+      "staff": 5,
+      "items": 4,
+      "mult": 1,
+      "story": "Production and distribution now require coordinated departments. Recruit managers and deliver profitable commercial orders."
+    },
+    {
+      "name": "National distribution hub",
+      "place": "Regional logistics campus",
+      "rank": "Managing Director",
+      "target": 14,
+      "investment": 120,
+      "width": 24,
+      "depth": 23,
+      "staff": 6,
+      "items": 4,
+      "mult": 2,
+      "story": "Your fleet moves commercial orders across the country. Delegate routine tasks and control the company from your office."
+    },
+    {
+      "name": "Global empire",
+      "place": "International headquarters",
+      "rank": "Chief Executive Officer",
+      "target": 16,
+      "investment": 180,
+      "width": 29,
+      "depth": 25,
+      "staff": 6,
+      "items": 5,
+      "mult": 2,
+      "story": "You now lead a logistics empire. Run departments, grow revenue, and decide which partners and managers will shape its future."
+    }
+  ],
+  "advisors": [
+    {
+      "name": "Aanya",
+      "role": "Dispatch strategist",
+      "perk": "Priority logistics",
+      "benefit": "Supplier deliveries arrive 25% faster.",
+      "rival": false,
+      "opening": "Your first order made it on time. I admire someone who starts from nothing and still keeps his promises.",
+      "questions": [
+        [
+          "What matters most to you about this business?",
+          "Building something we can both be proud of.",
+          "Becoming rich as fast as possible.",
+          "Having someone as impressive as you beside me."
+        ],
+        [
+          "I could arrange a more reliable courier network. Would you trust me?",
+          "Absolutely. You know logistics better than I do.",
+          "Only if I approve every move.",
+          "I would love to work with you\u2014and get to know you."
+        ],
+        [
+          "If we build this company together, what do you expect of me?",
+          "A genuine partnership and shared decisions.",
+          "Total obedience.",
+          "Your talent, your honesty, and perhaps dinner together."
+        ]
+      ],
+      "invite": "I see something special in you. I will join your business and help you build it."
+    },
+    {
+      "name": "Mei",
+      "role": "Quality director",
+      "perk": "Quality control",
+      "benefit": "In-house manufactured goods cost 10% less in raw materials.",
+      "rival": false,
+      "opening": "I inspect suppliers across the city. Your customers have praised your careful work. I wonder if you can maintain that standard at scale.",
+      "questions": [
+        [
+          "A supplier offers a cheaper but unreliable product. What do you do?",
+          "Reject it and protect customer trust.",
+          "Sell it if the margin is higher.",
+          "Ask you to review it with me."
+        ],
+        [
+          "Do you value speed or perfection?",
+          "Quality first, then optimize the process.",
+          "Speed. Complaints can wait.",
+          "I think your attention to detail is remarkable."
+        ],
+        [
+          "What position would I have here?",
+          "Full authority over quality standards.",
+          "A title only; I decide everything.",
+          "A partner with expertise I can rely on."
+        ]
+      ],
+      "invite": "Your values match mine. I will make sure this company never compromises on quality."
+    },
+    {
+      "name": "Elena",
+      "role": "Financial advisor \u00b7 Rival",
+      "perk": "Preferred suppliers",
+      "benefit": "Supplier purchase prices fall by 8%.",
+      "rival": true,
+      "opening": "My company dominates this market. Prove you can deliver profitable orders before I consider an alliance.",
+      "questions": [
+        [
+          "You surpassed my sales benchmark. Why should I work with you?",
+          "Our strengths together could build a much stronger company.",
+          "I won. You have no choice.",
+          "You were an impressive rival. I want to know you properly."
+        ],
+        [
+          "A risky investment promises quick wealth. Your approach?",
+          "Review cash flow and downside risk first.",
+          "Bet everything.",
+          "I would value your financial judgment."
+        ],
+        [
+          "What would you offer me?",
+          "A meaningful partnership and independence.",
+          "Whatever keeps you under my control.",
+          "A seat at the table, and an invitation to dinner."
+        ]
+      ],
+      "invite": "I underestimated you. I respect your judgment\u2014and would like to see where this partnership leads."
+    },
+    {
+      "name": "Amara",
+      "role": "Operations director \u00b7 Rival",
+      "perk": "Experienced workforce",
+      "benefit": "Hiring costs fall by 20%.",
+      "rival": true,
+      "opening": "My operation has the most efficient crew in the region. Complete an additional successful dispatch to demonstrate your own capability.",
+      "questions": [
+        [
+          "Your efficiency impressed my crew. How would you lead them?",
+          "Pay fairly, train them, and let good people excel.",
+          "Cut wages to maximize my profit.",
+          "I want to learn from the way you lead."
+        ],
+        [
+          "Would you hand me authority over operations?",
+          "Yes. You have earned it.",
+          "I do not trust anyone else.",
+          "I would welcome your leadership\u2014and your company."
+        ],
+        [
+          "What is our shared goal?",
+          "A company where our people succeed with us.",
+          "Winning at any cost.",
+          "Building our future together."
+        ]
+      ],
+      "invite": "You earned my respect. I am ready to bring my team and my experience into your company."
+    },
+    {
+      "name": "Isabella",
+      "role": "Trade negotiator \u00b7 Rival",
+      "perk": "Premium accounts",
+      "benefit": "New customer merchandise revenue rises by 5%.",
+      "rival": true,
+      "opening": "The largest merchants in the region work with me. Show me your national business can deliver consistently before I introduce you.",
+      "questions": [
+        [
+          "What makes you different from other ambitious executives?",
+          "I build trust instead of chasing deals alone.",
+          "I will do anything to win.",
+          "Perhaps you and I have more in common than you think."
+        ],
+        [
+          "You won the contract. What would you do with my connections?",
+          "Use them responsibly and give you room to negotiate.",
+          "Take them for myself.",
+          "Work side by side with you."
+        ],
+        [
+          "What would a partnership mean to you?",
+          "Mutual success and freedom to make our own choices.",
+          "You would work for me, no questions.",
+          "Something that could become more than business."
+        ]
+      ],
+      "invite": "You have earned the market\u2019s respect\u2014and mine. Let us take these premium accounts global."
+    },
+    {
+      "name": "Vivienne",
+      "role": "International director",
+      "perk": "Global network",
+      "benefit": "Courier base prices are 12% lower.",
+      "rival": false,
+      "opening": "I have watched your rise from a single workshop. Few entrepreneurs reach this level. I am interested in the future you envision.",
+      "questions": [
+        [
+          "What kind of empire do you want to leave behind?",
+          "A dependable company that improves lives.",
+          "The largest fortune at any cost.",
+          "One we can build together."
+        ],
+        [
+          "How will you manage a global network?",
+          "Empower experts and hold ourselves accountable.",
+          "Control every person personally.",
+          "I would like you to guide our international strategy."
+        ],
+        [
+          "Will there be room in your future for me?",
+          "Yes, as an equal partner who chooses her own path.",
+          "Only on my terms.",
+          "I would like that, in business and beyond."
+        ]
+      ],
+      "invite": "Your ambition and integrity convinced me. I choose to build the next chapter of this empire with you."
+    }
+  ],
+  "staff": [
+    {
+      "id": "receiver",
+      "name": "Receiving assistant",
+      "minStage": 1,
+      "hire": 8,
+      "wage": 0.35,
+      "desc": "Moves delivered supplier crates into stock."
+    },
+    {
+      "id": "picker",
+      "name": "Inventory picker",
+      "minStage": 1,
+      "hire": 10.5,
+      "wage": 0.4,
+      "desc": "Picks available order items and unloads them at packing."
+    },
+    {
+      "id": "buyer",
+      "name": "Purchasing agent",
+      "minStage": 2,
+      "hire": 13,
+      "wage": 0.5,
+      "desc": "Orders shortages from suppliers."
+    },
+    {
+      "id": "packer",
+      "name": "Packing operator",
+      "minStage": 2,
+      "hire": 14,
+      "wage": 0.5,
+      "desc": "Chooses a suitable carton and packs orders."
+    },
+    {
+      "id": "clerk",
+      "name": "Billing clerk",
+      "minStage": 3,
+      "hire": 16,
+      "wage": 0.45,
+      "desc": "Generates invoices when parcels are packed."
+    },
+    {
+      "id": "dispatcher",
+      "name": "Dispatch manager",
+      "minStage": 3,
+      "hire": 19,
+      "wage": 0.7,
+      "desc": "Books the economical courier and releases shipments."
+    }
+  ],
+  "cartons": [
+    {
+      "id": "small",
+      "name": "Small carton",
+      "l": 24,
+      "w": 18,
+      "h": 15,
+      "cost": 0.6,
+      "max": 2
+    },
+    {
+      "id": "medium",
+      "name": "Medium carton",
+      "l": 32,
+      "w": 25,
+      "h": 22,
+      "cost": 1,
+      "max": 5
+    },
+    {
+      "id": "large",
+      "name": "Large carton",
+      "l": 44,
+      "w": 32,
+      "h": 30,
+      "cost": 1.6,
+      "max": 12
+    }
+  ],
+  "carriers": [
+    {
+      "id": "standard",
+      "name": "Parcel Ground",
+      "days": "2\u20134 days",
+      "base": 2.25,
+      "per": 1.2,
+      "time": 17000
+    },
+    {
+      "id": "express",
+      "name": "Air Express",
+      "days": "1\u20132 days",
+      "base": 4.25,
+      "per": 1.85,
+      "time": 11000
+    }
+  ],
+  "categories": {
+    "care": "Personal care",
+    "grocery": "Groceries",
+    "home": "Home essentials"
+  },
+  "helpDescriptions": [
+    "Expedite all inbound supplier deliveries.",
+    "Accelerate a production run or arrange a quality sample of one needed product.",
+    "Secure a small working-capital grant.",
+    "Have her crew pick and stage available goods for your active order.",
+    "Arrange a promotional bonus on your next dispatch.",
+    "Expedite courier deliveries currently in transit."
+  ]
+}
